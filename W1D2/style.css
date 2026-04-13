@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+nav {
+    color: white;
+    background-color: #222f3e;
+        position: fixed;
+    width: 100%;
+    margin: 0;
+    top: 0px;
+    left: 0px;
+}
+
+#navbar {
+   background-color: #364759;
+    height: 20px;
+    padding: 5px;
+}
+nav img {
+    width: 91px;
+    padding: 5px 17px;
+    height: 34px;
+}
+
+.p-navbar {
+    display: inline;
+    margin: 0 10px;
+    font-size: 14px;
+}
+main {
+   padding: 100px 30px 5px;
+   background-color: #eaeded;
+}
+.shop {
+        background-color: #f56600;
+    height: 20px;
+    text-align: center;
+    padding: 7px;
+    color: white;
+   
+}
+.holiday {
+background-image: url(assets/bg-image.png);
+    height: 152px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 35px 0;
+    font-weight: bold;
+    padding-top: 35px;
+}
+.holiday p {
+    margin: 0;
+}
+.card {
+    width: 250px;
+    height: 315px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 0 10px;
+}
+.giftCard {
+    height: 380px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+.giftCard p {
+    padding: 15px 25px 0;
+}
+.giftCard span {
+    padding-left: 10px;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: #007185;
+}
+.giftCard div {
+    display: flex;
+    justify-content: space-around;
+}
+.accessories {
+margin-bottom: 22px;
+}
+.accessories img {
+ width: 100%;
+
+}
+.accessories p {
+        text-align: center;
+    margin: 0;
+   font-size: 1.1em;
+}
+.accessories span {
+    padding-left: 15px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #007185;
+}
+footer a {
+    background-color: #364759;
+    font-size: 0.9em;
+    display: block;
+    height: 30px;
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-weight: bold;
+}
+footer div {
+    background-color: #222f3e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    content: 258px;
+    height: 148px;
+}
+footer div img {
+    width: 150px;
+}

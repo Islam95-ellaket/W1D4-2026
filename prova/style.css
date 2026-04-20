@@ -1,0 +1,9 @@
+li::marker {
+    color: red;
+    font-size: 60px;
+    display: inline;
+}
+li::selection {
+  background: black;
+  color: rgb(29, 187, 29);
+}
